@@ -1,0 +1,33 @@
+.box{
+    margin: 0px,0px,0px,0px;
+    width: 100%;
+    display:flex;
+    justify-content: space-between;
+    
+
+    background-color: rgb(39, 52, 48);
+    color: white;
+    position: fixed;
+
+
+}
+.child-1{
+    
+    width: 50%;
+    display: flex;
+    justify-content: space-evenly;
+}
+img{
+    width: 100%;
+    display: block  ;
+}
+.child-2{
+    
+    width: 50%;
+    display: flex;
+    justify-content: end;
+    padding-top: 20px;
+    padding-right: 50px;
+    padding-bottom: 20px;
+
+}
